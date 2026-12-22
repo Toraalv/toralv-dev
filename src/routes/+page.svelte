@@ -1,7 +1,7 @@
 <script>
 	import { page } from "$app/state";
-	import SwayWindow from "$lib/SwayWindow.svelte";
-	import ProjectItem from "$lib/ProjectItem.svelte";
+	import SwayWindow from "#lib/SwayWindow.svelte";
+	import ProjectItem from "#lib/ProjectItem.svelte";
 	import projects from "./projects.json";
 	import { _ } from "svelte-i18n";
 </script>

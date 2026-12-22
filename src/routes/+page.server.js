@@ -1,4 +1,4 @@
-import { browser } from "$app/environment";
+import { browser } from "$app/env";
 import { locale, waitLocale } from "svelte-i18n";
 
 /** @type {import('./$types').PageServerLoad} */
